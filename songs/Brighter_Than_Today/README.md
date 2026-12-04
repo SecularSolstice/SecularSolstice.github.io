@@ -14,3 +14,4 @@ There are several versions on youtube, most impressively the [three solstice](ht
 
 The 2020 version is [here](https://youtu.be/OHJmYyp6f4s?t=297) and 2020 version with everyone singing [here](https://www.jefftk.com/solstice-2020/08-five-hundred-million--brighter-than-today--2020-12-20-022605.mp3) (skip to time 4:57).
 
+The sheet music is an attempt to transcribe a performance, and should not be seen as especially canonical.  Both in that it may contain errors and in that some things are a bit less fixed than sheet music implies.  In particular, syncopation is up to the performer (while keeping a steady downbeat) and is often subtler than the easily-transcribed 3:1.

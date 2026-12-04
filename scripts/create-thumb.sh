@@ -5,9 +5,9 @@ set -ex
 export PREFIX="$1"
 
 if ls gen/${PREFIX}*.pdf >/dev/null; then
-    convert -density 70 -negate -crop 600x315 "${ANN[@]}" \
-            $(ls gen/${PREFIX}*.pdf | head -n 1) gen/thumb.png 
-    if ls gen/${PREFIX}*.pdf | head -n 1 | grep sheet.music >/dev/null; then
+    convert -density 70 -channel RGB -negate -crop 600x315 "${ANN[@]}" \
+            $(ls gen/${PREFIX}*.pdf | tail -n 1) gen/thumb.png 
+    if ls gen/${PREFIX}*.pdf | tail -n 1 | grep sheet.music >/dev/null; then
         mv gen/thumb-0.png gen/thumb.png
     else
         convert \
