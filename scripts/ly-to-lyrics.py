@@ -38,7 +38,7 @@ for line in inf:
         dashes = '-' * len(note)
         outf.write('\n%s\n%s\n%s\n' % (dashes,note,dashes))
     elif inlyrics:
-        txt = line.replace(' | ',' ').replace(' -- ','').replace('"','').replace(' _','')
+        txt = line.replace(' | ',' ').replace(' -- ','').replace('"','').replace(' _','').strip()+'\n'
         if is_chorus and txt.strip():
             txt = '    '+txt
             chorus += txt
