@@ -8,8 +8,11 @@ if ls gen/${PREFIX}*.pdf >/dev/null; then
     convert -density 70 -channel RGB -negate -crop 600x315 "${ANN[@]}" \
             $(ls gen/${PREFIX}*.pdf | tail -n 1) gen/thumb.png 
     if ls gen/${PREFIX}*.pdf | tail -n 1 | grep sheet.music >/dev/null; then
-        mv gen/thumb-0.png gen/thumb.png
+        mv gen/thumb-0.png gen/thumb.png || echo "Only one page of sheet music, how quaint"
     else
+        if [ ! -f gen/thumb-0.png ]; then
+            mv gen/thumb.png gen/thumb-0.png
+        fi
         convert \
             -annotate +0+10 "$(grep '^# ' README.md | sed 's/# //')" \
             -gravity north -pointsize 32 -fill white  \
