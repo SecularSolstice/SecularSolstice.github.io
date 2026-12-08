@@ -391,6 +391,12 @@ const content = {
     "It could be a wonderful world if we just stopped messing it up",
   ],
 
+  'In_Summer': [
+    "In Summer",
+    "By Robert and Kristen Lopez (from Frozen)",
+    "A snowman dreams of what he's never had",
+  ],
+
   'Invisible_Republic_Anthem': [
     "Invisible Republic Anthem",
     "by Daniel Speyer",
@@ -2425,8 +2431,8 @@ for (let k in content) {
 
 
 const variants = {
-  'Bold_Orion': ["","original", ],
-  'Uplift': ["","toolsdrones", ],
+  'Bold_Orion': ["original", ],
+  'Uplift': ["toolsdrones", ],
 };
 const sections = [
   "A Little Darker",
@@ -2469,7 +2475,7 @@ const sections = [
 ];
 
 const programs = [
- "Austin_2022",  "Austin_2023",  "Bay_2013",  "Bay_2014",  "Bay_2015",  "Bay_2016",  "Bay_2018",  "Bay_2019",  "Bay_2022",  "Bay_2023",  "Bay_Outdoor_2016",  "Boston_2013",  "Boston_2015",  "Boston_2016",  "Boston_2017",  "Boston_2018",  "Boston_2019",  "Boston_2022",  "Boston_2023",  "Boston_2024",  "Childrens_Version",  "Frankfurt_2017",  "Frankfurt_2018",  "Frankfurt_2019",  "Miami_2022",  "Miami_2022_options",  "Montreal_2024",  "Montreal_2025",  "NYC_2011",  "NYC_2015",  "NYC_2016",  "NYC_2017",  "NYC_2018",  "NYC_2019",  "NYC_2021",  "NYC_2022",  "NYC_2023",  "NYC_2024",  "NYC_2025",  "North_America_2020",  "Portland_2022",  "Seattle_2017",  "Small_DC_2020",  "Washington_DC_2015",  "Washington_DC_2019",  "Washington_DC_2021",  "Washington_DC_2022",  "Washington_DC_2023",
+ "Austin_2022",  "Austin_2023",  "Bay_2013",  "Bay_2014",  "Bay_2015",  "Bay_2016",  "Bay_2018",  "Bay_2019",  "Bay_2022",  "Bay_2023",  "Bay_Outdoor_2016",  "Boston_2013",  "Boston_2015",  "Boston_2016",  "Boston_2017",  "Boston_2018",  "Boston_2019",  "Boston_2022",  "Boston_2023",  "Boston_2024",  "Childrens_Version",  "Frankfurt_2017",  "Frankfurt_2018",  "Frankfurt_2019",  "Miami_2022",  "Miami_2022_options",  "Montreal_2024",  "Montreal_2025",  "NYC_2011",  "NYC_2015",  "NYC_2016",  "NYC_2017",  "NYC_2018",  "NYC_2019",  "NYC_2021",  "NYC_2022",  "NYC_2023",  "NYC_2024",  "NYC_2025",  "NYC_2026_tentative",  "North_America_2020",  "Portland_2022",  "Seattle_2017",  "Small_DC_2020",  "Washington_DC_2015",  "Washington_DC_2019",  "Washington_DC_2021",  "Washington_DC_2022",  "Washington_DC_2023",
 ];
 
 const taglines = {
@@ -2493,6 +2499,7 @@ const taglines = {
   NYC_2022: '{Points of Leverage}',
   NYC_2023: '{The Complexity of Civilization}',
   NYC_2024: '{Coordination and Miscoordination}',
+  NYC_2026_tentative: '{The Fragility of Value}',
   Washington_DC_2023: '{Failed Experiments}',
 }
 
@@ -2503,11 +2510,11 @@ const recordings = {
   'Beyond_All_Towers': 'gen/Beyond_All_Towers-from-midi.mp3',
   'Bitter_Wind_March': 'Bitter_Wind_March-soundcloud.mp3',
   'Bold_Orion': 'Bold_Orion_DC_2022.mp3',
-  'Brighter_Than_Today': 'Brighter_than_Today_DC_2022.mp3',
+  'Brighter_Than_Today': 'gen/Brighter_Than_Today-from-midi.mp3',
   'Bring_the_Light_Reprise': 'gen/Bring_the_Light_Reprise-from-midi.mp3',
   'Chasing_Patterns': 'gen/Chasing_Patterns-from-midi.mp3',
   'Contract_Drafting_Em': 'gen/Contract_Drafting_Em-from-midi.mp3',
-  'Endless_Light': 'endless_lights_nyc2019.mp3',
+  'Endless_Light': 'gen/Endless_Light-from-midi.mp3',
   'Find_My_Tribe': 'gen/Find_My_Tribe-transcript-from_midi.mp3',
   'Gather_Round': 'Gather_Round-soundcloud.mp3',
   'Gonna_Be_A_Cyborg': 'Gonna_Be_A_Cyborg.mp3',
