@@ -951,6 +951,12 @@ const content = {
     "All the things that can only be done while here",
   ],
 
+  'Where_I_Want_To_Be': [
+    "Where I Want To Be",
+    "By Tim Rice, Benny Andersson and Björn Ulvaeus",
+    "Success isn't everything",
+  ],
+
   'Who_By_Fire': [
     "Who By Fire",
     "By Leonard Cohen",
