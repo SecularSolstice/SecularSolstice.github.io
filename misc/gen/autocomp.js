@@ -586,6 +586,12 @@ const content = {
     "One shots make the prisoners' dilemma much harder",
   ],
 
+  'Oy_u_Luzi': [
+    "Oy u Luzi (In The Meadow)",
+    "By Stepan Charnetsky, translated by Emma Wilson and Conifer Egitto",
+    "A Ukrainian Sich Riflemen march from 1914, using the drooping red kalyna (guelder rose) as an image of Ukraine, and promising that her people will lift it up again.",
+  ],
+
   'Scarborough_Fair': [
     "Scarborough Fair",
     "Traditional",
@@ -672,6 +678,12 @@ const content = {
     "Son of Man",
     "By Phil Collins",
     "Growing up",
+  ],
+
+  'Song_of_Choice': [
+    "Song of Choice",
+    "By Peggy Seeger, arranged by Solas",
+    "A warning, framed as a garden left to weeds, against looking away while fascism takes root.",
   ],
 
   'Song_of_the_Artesian_Water': [
@@ -854,6 +866,12 @@ const content = {
     "The Sun Will Come Up Tomorrow",
     "By Charles Strouse and Martin Charnin (mostly)",
     "A naive orphan's simple optimism, slightly tweaked",
+  ],
+
+  'The_Times_They_Are_A_Changin': [
+    "The Times They Are A-Changin'",
+    "By Bob Dylan",
+    "A 1964 protest anthem calling on writers, politicians, and parents to recognize that the world is changing and to get out of the way of the new.",
   ],
 
   'The_Wild_West_Is_Where_I_Want_To_Be': [
@@ -2541,7 +2559,7 @@ const sections = [
 ];
 
 const programs = [
- "Austin_2022",  "Austin_2023",  "Bay_2013",  "Bay_2014",  "Bay_2015",  "Bay_2016",  "Bay_2018",  "Bay_2019",  "Bay_2022",  "Bay_2023",  "Bay_Outdoor_2016",  "Boston_2013",  "Boston_2015",  "Boston_2016",  "Boston_2017",  "Boston_2018",  "Boston_2019",  "Boston_2022",  "Boston_2023",  "Boston_2024",  "Chicago_2023",  "Chicago_2024",  "Childrens_Version",  "Frankfurt_2017",  "Frankfurt_2018",  "Frankfurt_2019",  "Miami_2022",  "Miami_2022_options",  "Montreal_2024",  "Montreal_2025",  "NYC_2011",  "NYC_2015",  "NYC_2016",  "NYC_2017",  "NYC_2018",  "NYC_2019",  "NYC_2021",  "NYC_2022",  "NYC_2023",  "NYC_2024",  "NYC_2025",  "NYC_2026_tentative",  "North_America_2020",  "Portland_2022",  "Seattle_2017",  "Small_DC_2020",  "Washington_DC_2015",  "Washington_DC_2019",  "Washington_DC_2021",  "Washington_DC_2022",  "Washington_DC_2023",
+ "Austin_2022",  "Austin_2023",  "Bay_2013",  "Bay_2014",  "Bay_2015",  "Bay_2016",  "Bay_2018",  "Bay_2019",  "Bay_2022",  "Bay_2023",  "Bay_Outdoor_2016",  "Boston_2013",  "Boston_2015",  "Boston_2016",  "Boston_2017",  "Boston_2018",  "Boston_2019",  "Boston_2022",  "Boston_2023",  "Boston_2024",  "Chicago_2023",  "Chicago_2024",  "Chicago_2025",  "Childrens_Version",  "Frankfurt_2017",  "Frankfurt_2018",  "Frankfurt_2019",  "Miami_2022",  "Miami_2022_options",  "Montreal_2024",  "Montreal_2025",  "NYC_2011",  "NYC_2015",  "NYC_2016",  "NYC_2017",  "NYC_2018",  "NYC_2019",  "NYC_2021",  "NYC_2022",  "NYC_2023",  "NYC_2024",  "NYC_2025",  "NYC_2026_tentative",  "North_America_2020",  "Portland_2022",  "Seattle_2017",  "Small_DC_2020",  "Washington_DC_2015",  "Washington_DC_2019",  "Washington_DC_2021",  "Washington_DC_2022",  "Washington_DC_2023",
 ];
 
 const taglines = {
