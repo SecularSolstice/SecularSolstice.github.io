@@ -19,6 +19,19 @@ cssoutf=open(cssfn,'w')
 cssoutf.write('@page { size: legal; }')
 cssoutf.close()
 
+if len(sys.argv) > 2 and sys.argv[2]=='--for':
+    forperson = sys.argv[3]
+    assignments = {}
+    skippingText = ''
+    with open(fn.replace('.list','.assignments')) as assignf:
+        for line in assignf:
+            content, performer = line.split(' -- ')
+            assignments[content] = performer
+    outfn = sys.argv[1].replace('.list',f'-for-{forperson}.pdf')
+else:
+    forperson = False
+    outfn = sys.argv[1].replace('.list','.pdf')
+    
 for line in inf:
     line=line.strip()
     if line=='' or line[0]=='#' or (line[0]=='{' and line[-1]=='}'):
@@ -31,6 +44,13 @@ for line in inf:
         variant += '--'
     else:
         variant = ''
+    if forperson:
+        if forperson not in assignments[content]:
+            skippingText += f'* {content}: {assignments[content]}\n'
+            continue
+        elif skippingText:
+            run(['pandoc', '-V', 'geometry:papersize={ 8.5in, 14in }', '-V', 'geometry:margin=0.5in', '-V', 'fontsize=17pt','-V', 'documentclass=extarticle', '-o', f'{outd}/{i-1}.pdf'], input=skippingText, text=True, check=True)
+            skippingText = ''
     print(f'Trying "{content}" ({i})')
     if exists(f'../speeches/{content}.md'):
         run(['pandoc', ('../speeches/%s.md' % content), '-V', 'geometry:papersize={ 8.5in, 14in }', '-V', 'geometry:margin=0.5in', '-V', 'fontsize=17pt','-V', 'documentclass=extarticle', '-o', f'{outd}/{i}.pdf'], check=True)
@@ -44,7 +64,7 @@ for line in inf:
             continue
         if content=='Howl_Abridged' and format=='sheet-music':
             continue
-        g=glob(f'../songs/{content}/gen/{content}-{variant}{format}.*')
+        g=glob(f'../songs/{content}/{format}.*') + glob(f'../songs/{content}/gen/{content}-{variant}{format}.*')
         if g:
             print('  found %s'%format)
             found=False
@@ -70,7 +90,8 @@ for line in inf:
                 break
     else:
         print(f'WARNING: skipping {content}')
+        run(['pandoc', '-V', 'geometry:papersize={ 8.5in, 14in }', '-V', 'geometry:margin=0.5in', '-V', 'fontsize=17pt','-V', 'documentclass=extarticle', '-o', f'{outd}/{i}.pdf'], input=f'# {content}: Not Available', text=True, check=True)
         
-run(['gs', '-dNOPAUSE', '-sDEVICE=pdfwrite', f'-sOUTPUTFILE={sys.argv[1]}.pdf', '-dBATCH'] + [ f'{outd}/{j}.pdf' for j in range(1,i+1) ], check=True)
+run(['gs', '-dNOPAUSE', '-sDEVICE=pdfwrite', f'-sOUTPUTFILE={outfn}', '-dBATCH'] + [ f'{outd}/{j}.pdf' for j in range(1,i+1) if exists(f'{outd}/{j}.pdf')], check=True)
 print(outd)
 remove(cssfn)
