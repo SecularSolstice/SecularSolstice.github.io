@@ -8,6 +8,8 @@
   copyright = #(if (not (ly:get-option 'compact)) "CC-SA-BY" "")
 }
 
+#(set-global-staff-size 18)
+
 wordsintro = \lyricmode {
   I found a ba -- by ge -- nie, in a bot -- tle by the sea
   Seemed so small and weak but I saw op -- por -- tu -- ni -- ty
@@ -72,6 +74,16 @@ wordsend = \lyricmode {
   So I made a list (so I made a list)
   Of rules a mi -- le long
 
+
+Then I made my wish! (Made my wish!)
+E -- ven though I was -- n’t sure
+A -- go -- nized a -- while (A -- go -- nized a -- while)
+Could -- n’t wait for -- e -- ver more
+There were peo -- ple cry -- ing (cry -- ing)
+Dy -- ing as I planned
+So I turned and said (I turned and said)
+My wish is your com -- mand
+
   OH SHIT!
 }
 
@@ -120,8 +132,17 @@ melody = \relative c' {
    r2 a4 a g4 g fis fis e2 ~ e r \break
    d4 d fis fis b2
    d,4 d fis fis b r
-   a2 a a d4 b a2 r
-   d( cis b a) d,4 r
+   a2 a a b4 g e2 ~ e
+   \key e \major
+   r4 e8 e fis4 gis b2 fis4 gis b2 r
+   e,4 e a a gis gis fis2 ~ fis r \break
+   e4 e gis e b'2 e,4 e gis e b'2 
+   b4 fis b fis dis' b e,2 ~ e2 r \break
+   e4 e fis e gis e gis e
+   a e cis' a fis2 ~ fis r \break
+   e4 fis a gis a fis a gis a r
+   r gis b2 fis dis'4. cis8 b2 ~ b r
+   a2( e c) \xNote c4
 }
 
 harmony = \chordmode {
@@ -142,7 +163,14 @@ harmony = \chordmode {
   d fis:m a e:m
   d fis:m a e:m
   d a fis:m e:m
-  d b:m a b:m d a2 d:m 
+  d b:m a e:m 
+  
+  e gis:m b fis:m
+  e gis:m b e
+  e a fis:m
+  e a b
+  e a:m r 
+  
 }
 
 \score {
