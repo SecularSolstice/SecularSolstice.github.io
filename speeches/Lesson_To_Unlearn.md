@@ -17,7 +17,7 @@ Getting a good grade in a class on x is so different from learning a lot about x
 
 Is it so bad if learning is conflated with grades? Yes, it is bad. And it wasn't till decades after college, when I was running Y Combinator, that I realized how bad it is.
 
-When I started advising startup founders at Y Combinator, especially young ones, I was puzzled by the way they always seemed to make things overcomplicated. How, they would ask, do you raise money? What's the trick for making venture capitalists want to invest in you?  How does one get lots of users?  Launch on a tuesday?
+When I started advising startup founders, especially young ones, I was puzzled by the way they always seemed to make things overcomplicated. How, they would ask, do you raise money? What's the trick for making venture capitalists want to invest in you?  How does one get lots of users?  Launch on a tuesday?
 
 The way you get lots of users is to make the product really great. Then people will not only use it but recommend it to their friends, so your growth will be exponential.  What makes a startup promising, not just in the eyes of investors but in fact, is growth.
 
