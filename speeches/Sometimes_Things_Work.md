@@ -1,7 +1,9 @@
 # Sometimes Things Work
 ## By Scott Alexander
 
-Many dystopian novels depend on what might be called "rigged thought experiments".  The world becomes more efficient, but your name is changed to a number because it's more efficient to rename everyone than to code a lookup table.  We've ended crime but also classical music as a side effect.  The downside does not emerge naturally from the premise.
+*Assembled from [Against Dystopias](https://www.reddit.com/r/slatestarcodex/comments/ddoldo/against_dystopias_from_scotts_old_blog/) and [Book Review: Seeing Like a State](https://slatestarcodex.com/2017/03/16/book-review-seeing-like-a-state/)*
+
+Many dystopian novels depend on what might be called "rigged thought experiments".  The world becomes more efficient, but your name is changed to a number. Because in this world it's somehow more efficient to rename everyone than to spend five minutes writing a lookup table.  We've ended crime -- but also classical music as a "side effect".  The downside does not emerge naturally from the premise.
 
 If you take away banning music, changing people's names to numbers, and being told whom to marry, pretty much all that's left of these "dystopias" is the part where there's no war or violence or povery or disease. The failure of most readers to pick up on the importance of this point is probably worth an essay in itself.
 

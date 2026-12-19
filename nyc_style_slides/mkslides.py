@@ -17,7 +17,7 @@ sections = []
 
 for line in open(f'{basedir}/lists/{name}.list'):
     line = line.strip()
-    if not line:
+    if not line or line[0]=='{':
         continue
     elif line.startswith('#'):
         if line[1:].strip() == 'Dusk': # Special Case
