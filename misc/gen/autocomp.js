@@ -1904,6 +1904,12 @@ const content = {
     "[speech]",
   ],
 
+  'Pleasure_of_Drowning': [
+    "The Pleasures of Drowning",
+    "By Sam Harris",
+    "[speech]",
+  ],
+
   'Prediction_Artificial_Intelligence': [
     "Prediction: Artificial Intelligence",
     "[speech]",
