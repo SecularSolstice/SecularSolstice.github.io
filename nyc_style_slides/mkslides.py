@@ -61,7 +61,14 @@ for line in open(f'{basedir}/lists/{name}.list'):
             lyrics=lyrics.replace('(transition directly into 5000 years)','')
             if cont.ref in {'Hymn_to_the_Breaking_Strain', 'Here_and_Now'}: # Special Case
                 lyrics = lyrics.replace('interlude','').replace('cut non-drum instruments','').replace(' - ','').replace('-','')
+            if cont.ref in {'Landsailor'}: # Special Case
+                lyrics = re.sub('\\([^)]*\\)','',lyrics)
             paragraphs=re.split('\n\n+', lyrics)
+            if cont.ref in {'Landsailor'}: # Special Case
+                for i in range(1,len(paragraphs)):
+                    if len(paragraphs[i])<20 and paragraphs[i-1] and len(paragraphs[i-1])<100:
+                        paragraphs[i-1] += ' ' + paragraphs[i]
+                        paragraphs[i] = ''
             for pa in paragraphs:
                 if not pa.strip():
                     continue
