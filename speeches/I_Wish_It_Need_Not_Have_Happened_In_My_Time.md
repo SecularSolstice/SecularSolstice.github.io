@@ -1,5 +1,5 @@
 # I wish it need not have happened in my time
-## By Quinn Dougherty
+## By Quinn Dougherty, with J.R.R. Tolkien
 
 Many of us are focused on impact, altruism, making the world better, making the world last longer.
 
