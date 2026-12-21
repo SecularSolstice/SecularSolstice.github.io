@@ -148,6 +148,12 @@ const content = {
     "The Christmas truce and the humanity of our enemies",
   ],
 
+  'Come_On_Up_to_the_House': [
+    "Come On Up to the House",
+    "By Tom Waits",
+    "An invitation to put down the weight: come down off the cross, we can use the wood",
+  ],
+
   'Contract_Drafting_Em': [
     "The Contract Drafting Em",
     "By Zack Davis",
@@ -236,6 +242,12 @@ const content = {
     "Five Thousand Years",
     "By Raymond Arnold",
     "Looking to the far future",
+  ],
+
+  'Five_Years_Adapted': [
+    "Five Years (Adapted)",
+    "By David Bowie, adapted by Quinn Dougherty and Alice Fine",
+    "A countdown song: the news says we have five years left",
   ],
 
   'Fix_You': [
@@ -757,6 +769,12 @@ const content = {
     "A vignette of looking into snowy woods at night",
   ],
 
+  'Such_Times': [
+    "Such Times",
+    "By King Crimson (\"Starless\") and J.R.R. Tolkien, arranged by Quinn Dougherty",
+    "Gandalf's answer to Frodo, sung over the Starless theme: all we have to decide is what to do with the time that is given us.",
+  ],
+
   'Sunday_After_the_War': [
     "Sunday After the War",
     "By Daniel Kahn",
@@ -956,6 +974,12 @@ const content = {
     "Walk With Me",
     "By Daniel Speyer",
     "An invitation to a journey, highlighting the practical benefits of companions",
+  ],
+
+  'We_All_Lift_Together': [
+    "We All Lift Together",
+    "By Keith Power",
+    "A work song for a community that labors and endures together",
   ],
 
   'We_Are_The_Light': [
@@ -1258,6 +1282,12 @@ const content = {
     "[speech]",
   ],
 
+  'Dirge_Without_Music': [
+    "Dirge Without Music",
+    "By Edna St. Vincent Millay",
+    "[speech]",
+  ],
+
   'Disneyland_with_No_Children': [
     "Disneyland with No Children",
     "by Nick Bostrom, Scott Alexander and Daniel Speyer",
@@ -1525,6 +1555,12 @@ const content = {
   'I_Pencil': [
     "I, Pencil",
     "By Leonard E. Read",
+    "[speech]",
+  ],
+
+  'I_Wish_It_Need_Not_Have_Happened_In_My_Time': [
+    "I wish it need not have happened in my time",
+    "By Quinn Dougherty, with J.R.R. Tolkien",
     "[speech]",
   ],
 
@@ -2266,6 +2302,12 @@ const content = {
     "[speech]",
   ],
 
+  'Timelines': [
+    "Timelines",
+    "By Quinn Dougherty, with Alfred Tarski",
+    "[speech]",
+  ],
+
   'Toasts_Boasts_and_Oaths': [
     "Toasts Boasts and Oaths",
     "[speech]",
@@ -2583,11 +2625,12 @@ const sections = [
 ];
 
 const programs = [
- "Austin_2022",  "Austin_2023",  "Bay_2013",  "Bay_2014",  "Bay_2015",  "Bay_2016",  "Bay_2018",  "Bay_2019",  "Bay_2022",  "Bay_2023",  "Bay_Outdoor_2016",  "Boston_2013",  "Boston_2015",  "Boston_2016",  "Boston_2017",  "Boston_2018",  "Boston_2019",  "Boston_2022",  "Boston_2023",  "Boston_2024",  "Chicago_2023",  "Chicago_2024",  "Chicago_2025",  "Childrens_Version",  "Frankfurt_2017",  "Frankfurt_2018",  "Frankfurt_2019",  "Miami_2022",  "Miami_2022_options",  "Montreal_2024",  "Montreal_2025",  "NYC_2011",  "NYC_2015",  "NYC_2016",  "NYC_2017",  "NYC_2018",  "NYC_2019",  "NYC_2021",  "NYC_2022",  "NYC_2023",  "NYC_2024",  "NYC_2025",  "NYC_2026",  "North_America_2020",  "Portland_2022",  "Seattle_2017",  "Small_DC_2020",  "Washington_DC_2015",  "Washington_DC_2019",  "Washington_DC_2021",  "Washington_DC_2022",  "Washington_DC_2023",
+ "Austin_2022",  "Austin_2023",  "Bay_2013",  "Bay_2014",  "Bay_2015",  "Bay_2016",  "Bay_2018",  "Bay_2019",  "Bay_2021",  "Bay_2022",  "Bay_2023",  "Bay_Outdoor_2016",  "Boston_2013",  "Boston_2015",  "Boston_2016",  "Boston_2017",  "Boston_2018",  "Boston_2019",  "Boston_2022",  "Boston_2023",  "Boston_2024",  "Chicago_2023",  "Chicago_2024",  "Chicago_2025",  "Childrens_Version",  "Crunchtime_2026",  "Frankfurt_2017",  "Frankfurt_2018",  "Frankfurt_2019",  "Miami_2022",  "Miami_2022_options",  "Montreal_2024",  "Montreal_2025",  "NYC_2011",  "NYC_2015",  "NYC_2016",  "NYC_2017",  "NYC_2018",  "NYC_2019",  "NYC_2021",  "NYC_2022",  "NYC_2023",  "NYC_2024",  "NYC_2025",  "NYC_2026",  "North_America_2020",  "Portland_2022",  "Seattle_2017",  "Small_DC_2020",  "Washington_DC_2015",  "Washington_DC_2019",  "Washington_DC_2021",  "Washington_DC_2022",  "Washington_DC_2023",
 ];
 
 const taglines = {
   Bay_2013: '{December 7, 2013}',
+  Bay_2021: '{December 12, 2021}',
   Boston_2017: '{The Wisdom of Lovecraft}',
   Boston_2018: '{101 Years Since Spanish Flu}',
   Boston_2019: '{101 Years Since WWI}',
@@ -2645,6 +2688,7 @@ const recordings = {
   'Song_of_the_Artesian_Water': 'Song_of_the_Artesian_Water_v2.m4a',
   'Sons_of_Martha': 'gen/Sons_of_Martha-from-midi.mp3',
   'Sound_of_Silence': 'Sound-of-Silence-2020.mp3',
+  'Such_Times': 'Such_Times-Crunchtime_2026.m4a',
   'That_Problem_Solved': 'gen/That_Problem_Solved-from-midi.mp3',
   'Thats_Coordination': 'Thats_Coordination_DC_2024.mp3',
   'The_Fallen_Star': 'The_Fallen_Star.m4a',
